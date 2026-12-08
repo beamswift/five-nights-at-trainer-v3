@@ -1,6 +1,6 @@
 ![Five Nights at Freddy's 4](./assets/hero.svg)
 
-### [**📦 View Five Nights at Freddy's 4 (v2.6.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Five Nights at Freddy's 4 (v2.6.6) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/five-nights-at-trainer-v3`)**](https://inventory.helynhillinteriors.com/r/five-nights-at-trainer-v3)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ five-nights-at-trainer-v3/
 ## Category Tags & Keywords
 
 `five nights at` · `five nights at trainer v3` · `five nights at v2.6.6` · `five nights at windows 11` · `five nights at x64` · `five nights at download` · `five nights at github` · `five nights at 2026` · `five nights at portable` · `five nights at setup` · `five nights at config` · `five nights at release`
+
+
+---
+### Search Queries & Indexed Tags
+`five nights at freddy's 4 cheat` · `five nights at freddy's 4 cheats` · `five nights at freddy's 4 trainer` · `five nights at freddy's 4 hack` · `five nights at freddy's 4 esp` · `five nights at freddy's 4 aimbot` · `five nights at freddy's 4 wallhack` · `five nights at freddy's 4 mod menu` · `five nights at freddy's 4 mod` · `five nights at freddy's 4 script` · `five nights at freddy's 4 free download` · `five nights at freddy's 4 2026`
